@@ -1,5 +1,3 @@
-# Tips 
-
 ## Never use `%` in a flex box
 
 You will get a random jank in the layout if you do so. 

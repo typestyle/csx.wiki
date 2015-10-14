@@ -7,7 +7,7 @@ You will get a random jank in the layout if you do so.
 * If you want a child to be 100% in both dimensions, then use `vertical` on parent and `flex` on the child to have it take up all available parent space.
 
 
-## Padding not margin
+## `padding` not `margin`
 
 Margins collapse, padding doesn't. If you want a maintainable layout don't be lazy and use margin, instead just wrap in a div
 

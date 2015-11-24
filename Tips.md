@@ -20,3 +20,7 @@ Margins collapse, padding doesn't. If you want a maintainable layout don't be la
 ## `inline-block` not `inline`
 
 If you are curious [here is a visual difference](http://stackoverflow.com/a/14033814/390330). Don't have something that completely ignores its `height` property. Also, [`inline` doesn't work with CSS transforms](http://stackoverflow.com/a/14883287/390330).
+
+## Center text in a div
+
+You can use the styles `csx.flexRoot + csx.center` however it will eat up empty spans so you should combine with `whiteSpace:'pre'`. 
